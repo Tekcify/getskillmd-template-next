@@ -1,0 +1,12 @@
+{
+  "name": "next",
+  "placeholderFiles": [
+    "package.json",
+    "README.md",
+    "app/layout.tsx",
+    "app/page.tsx",
+    "lib/tokens.ts"
+  ],
+  "globalsCss": "app/globals.css",
+  "tokensTs": "lib/tokens.ts"
+}
